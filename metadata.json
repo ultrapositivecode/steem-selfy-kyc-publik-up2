@@ -1,0 +1,6 @@
+{
+  "name": "Steem Private Selfie KYC",
+  "description": "Приватна верифікація через Steem Blockchain з локальним шифруванням селфі.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
